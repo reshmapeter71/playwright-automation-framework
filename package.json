@@ -1,0 +1,33 @@
+{
+  "name": "playwright-automation-framework",
+  "version": "1.0.0",
+  "description": "Scalable Playwright TypeScript automation framework supporting UI, API, and WebSocket testing.",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/reportRunner.mjs run",
+    "test:ui": "node scripts/reportRunner.mjs run --project=chromium --project=firefox --project=webkit",
+    "test:api": "node scripts/reportRunner.mjs run --project=api",
+    "test:ws": "node scripts/reportRunner.mjs run --project=websockets",
+    "test:unit": "node scripts/reportRunner.mjs run --project=unit",
+    "test:chromium": "node scripts/reportRunner.mjs run --project=chromium",
+    "test:firefox": "node scripts/reportRunner.mjs run --project=firefox",
+    "test:webkit": "node scripts/reportRunner.mjs run --project=webkit",
+    "test:raw": "playwright test",
+    "report:prepare": "node scripts/reportRunner.mjs prepare",
+    "report:generate": "node scripts/reportRunner.mjs generate",
+    "report:open": "node scripts/reportRunner.mjs open",
+    "report:clean": "node scripts/reportRunner.mjs clean",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/ws": "^8.18.2",
+    "allure-commandline": "^2.46.2",
+    "allure-js-commons": "^3.16.0",
+    "allure-playwright": "^3.16.0",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2",
+    "ws": "^8.23.2"
+  }
+}

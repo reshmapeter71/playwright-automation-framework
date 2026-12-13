@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build & TypeScript cache
+dist/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Playwright & test artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Allure raw results & generated reports
+allure-results/
+allure-report/
+reports/*
+!reports/.gitkeep
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Framework unit tests (tracked in Git; uncomment only to ignore locally)
+# tests/unit/

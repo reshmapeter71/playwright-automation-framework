@@ -1,0 +1,6 @@
+{
+  "newUsers": [
+    { "name": "Grace Hopper", "email": "grace.hopper@example.com", "role": "editor" },
+    { "name": "Katherine Johnson", "email": "katherine.johnson@example.com", "role": "viewer" }
+  ]
+}
